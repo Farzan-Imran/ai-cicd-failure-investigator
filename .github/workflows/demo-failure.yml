@@ -1,0 +1,17 @@
+name: Demo Failure
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-failure:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Successful step
+        run: echo "Starting test pipeline"
+
+      - name: Intentional failure
+        run: |
+          echo "Simulating a CI/CD failure"
+          exit 1

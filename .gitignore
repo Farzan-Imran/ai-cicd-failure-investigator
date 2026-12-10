@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+
+# Virtual Environment
+venv/
+.env
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+
+
+# Operating System
+.DS_Store
